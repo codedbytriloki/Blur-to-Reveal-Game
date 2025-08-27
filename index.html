@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blur the Image</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Image Reveal Challenge</h1>
+    <h3>Score : <span id="score">0</span></h3>
+    <div class="image-container">
+      <img src="" alt="Fly" id="myImage">
+    </div>
+    <input type="text" id="guessInput" placeholder="Enter your guess...">
+    <button id="guessBtn" onclick="checkGuess()">Guess</button>
+    <p id="message"></p>
+    <button id="showHint" onclick="showHint()">Hint</button>
+    <p id="hintText"></p>
+    <button id="nextBtn" onclick="nextImage()" style="display: none;">Next</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
